@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="highlights.css">
+  <link rel="stylesheet" href="highlights.css?v=2">
   <script src="main.js" defer></script>
 </head>
 <body>
@@ -165,12 +165,20 @@
           </div>
           <p class="highlight-credit">Grateful to the ASQI team, our mentor <a href="https://ma-hossain.github.io/" target="_blank" rel="noopener noreferrer">Dr. Mohammad Arif Hossain</a>, and MTSU's QRISE Center for the opportunity.</p>
         </article>
-        <article class="highlight-card highlight-service">
-          <div class="highlight-topline"><span class="highlight-kicker">ACADEMIC SERVICE</span><span class="highlight-date">2026</span></div>
-          <h3>Conference Reviewer</h3>
-          <p class="highlight-service-name">MSN 2026</p>
-          <p>Served as a reviewer for a research submission to MSN 2026, providing peer-review feedback in support of the conference's technical program.</p>
-          <div class="highlight-service-footer"><span aria-hidden="true">◇</span> RESEARCH COMMUNITY · PEER REVIEW</div>
+        <article class="highlight-card highlight-service" id="academic-service" aria-labelledby="reviewer-title">
+          <div class="highlight-topline"><span class="highlight-kicker">ACADEMIC SERVICE</span></div>
+          <h3 id="reviewer-title">Conference Reviewer</h3>
+          <ul class="review-list" role="list">
+            <li>
+              <a href="https://www.comsoc.org/conferences-events/ieee-wireless-communications-and-networking-conference-2027" target="_blank" rel="noopener noreferrer">IEEE WCNC 2027 <span aria-hidden="true">↗</span></a>
+              <p>IEEE Wireless Communications and Networking Conference</p>
+            </li>
+            <li>
+              <a href="https://ieee-msn.org/2026/" target="_blank" rel="noopener noreferrer">MSN 2026 <span aria-hidden="true">↗</span></a>
+              <p>22nd International Conference on Mobility, Sensing and Networking</p>
+            </li>
+          </ul>
+          <a class="highlight-service-footer" href="cv.html#cv-service">Academic service in my CV <span aria-hidden="true">→</span></a>
         </article>
       </div>
     </section>

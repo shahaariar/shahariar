@@ -1,4 +1,4 @@
-/* Additional portfolio section: 2026 achievements and academic service. */
+/* Achievements and academic service */
 .highlights-section .section-heading { margin-bottom: 36px; }
 .highlights-grid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(270px, .85fr); gap: 18px; align-items: stretch; }
 .highlight-card { min-width: 0; padding: 38px; border: 1px solid var(--line); border-radius: 12px; display: flex; flex-direction: column; background: #fff; }
@@ -19,12 +19,15 @@
 .highlight-credit a { color: var(--accent); }
 .highlight-service { background: var(--navy); border-color: var(--navy); color: #fff; }
 .highlight-service .highlight-kicker { background: #265449; color: #b1edcc; }
-.highlight-service .highlight-date { color: #aec5b9; }
 .highlight-service h3 { color: #fff; }
-.highlight-card .highlight-service-name { color: #9dd6b6; font: 800 1.15rem Manrope, sans-serif; margin: 0 0 21px; }
-.highlight-service > p:not(.highlight-service-name) { color: #c6d8cd; }
-.highlight-service-footer { font: 800 .66rem/1.5 Manrope, sans-serif; color: #a5d7bb; letter-spacing: .07em; border-top: 1px solid #3b6457; padding-top: 23px; margin-top: auto; }
-.highlight-service-footer span { margin-right: 6px; font-size: 1.15rem; }
+.review-list { list-style: none; margin: 0 0 24px; padding: 0; }
+.review-list li + li { margin-top: 20px; border-top: 1px solid #3b6457; padding-top: 20px; }
+.review-list a, .highlight-service-footer { display: flex; justify-content: space-between; align-items: center; gap: 8px; color: #a6e6c3; text-decoration: none; }
+.review-list a { font: 800 1.15rem/1.5 Manrope, sans-serif; }
+.review-list p { color: #c6d8cd; font-size: .91rem; line-height: 1.6; margin: 5px 0 0; }
+.highlight-service-footer { font-weight: 700; font-size: .84rem; line-height: 1.5; margin-top: auto; border-top: 1px solid #3b6457; padding-top: 19px; }
+.highlight-service-footer span { font-size: 1.15rem; }
+.highlight-service a:hover, .highlight-service a:focus-visible { color: #fff; text-decoration: underline; text-underline-offset: .2em; }
 @media (min-width: 721px) and (max-width: 1000px) {
   .site-nav { gap: 14px; }
   .site-nav a { font-size: .75rem; }
